@@ -1,0 +1,199 @@
+/* ============================================
+   VARIABLES — couleurs, typo, espacements
+   ============================================ */
+
+:root {
+  /* Couleurs */
+  --color-primary: #df805a;
+  --color-secondary: #4c341a;
+  --color-accent: #df805a;
+  --color-bg: #4c341a;
+  --color-bg-alt: #df805a;
+  --color-text: #ffffff;
+  --color-text-light: #ffffff;
+  --color-border: #df805a;
+  --color-ink: var(--color-secondary);
+  --color-white: #ffffff;
+  --color-polaroid-terre: #eeb9aa;
+  --color-polaroid-ciel: #ecf6f7;
+
+  /* Typographie */
+  --font-heading: "Roboto Condensed", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-script: "Just Me Again Down Here", cursive;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.125rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 2.5rem;
+  --font-size-4xl: 3rem;
+
+  /* Une seule taille par rôle, toujours prise dans l'échelle */
+  --font-size-title: var(--font-size-3xl);
+  --font-size-lead: var(--font-size-xl);
+  --font-size-quote: var(--font-size-2xl);
+  --font-size-label: var(--font-size-lg);
+  --font-size-nav: var(--font-size-2xl);
+  --font-size-ticker: var(--font-size-xl);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Espacements */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --section-title-offset: 7.5625rem;
+
+  /* Bordures & Rayons */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --border-color: var(--color-border);
+
+  /* Ombres */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Largeurs max */
+  --max-width-content: 720px;
+  --max-width-site: 1200px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.25, 0.64, 1);
+  --reveal-duration: 0.9s;
+  --reveal-duration-slow: 1.12s;
+  --reveal-duration-fast: 0.74s;
+  --reveal-distance-sm: 0.7rem;
+  --reveal-distance: 1.5rem;
+  --reveal-distance-lg: 2.15rem;
+  --reveal-blur: 0.3rem;
+  --reveal-scale: 0.9;
+  --reveal-scale-photo: 0.975;
+  --reveal-scale-star: 0.8;
+  --reveal-drift: 0.55;
+  --reveal-tilt: -8deg;
+  --reveal-spin: -18deg;
+  --hero-intro-zoom: 1.06;
+  --hero-intro-fade: 1.15s;
+  --hero-intro-duration: 2.7s;
+
+  /* Hero */
+  --hero-ticker-height: 2.875rem;
+  --hero-logo-width: 22.244rem;
+  --hero-logo-height: 15.486rem;
+  --hero-tagline-offset: 7.656rem;
+  --hero-photo-opacity: 0.76;
+  --hero-photo-focus: 64.87%;
+  --hero-mark-size: 3.3125rem;
+  --hero-nav-offset: 1rem;
+  --hero-nav-padding-start: 3.0625rem;
+  --hero-nav-padding-end: 4.5625rem;
+  --hero-ticker-duration: 36s;
+
+  /* Section rêve */
+  --dream-photo-opacity: 0.58;
+  --polaroid-width: 9.25rem;
+  --polaroid-height: 11.0625rem;
+
+  /* Section hello */
+  --hello-sky-opacity: 0.37;
+  --hello-canvas-width: 90rem;
+  --hello-canvas-height: 117.5rem;
+  --snapshot-width: 9.25rem;
+  --snapshot-height: 11.0625rem;
+  --snapshot-photo: 8.4018rem;
+  --snapshot-photo-offset: 0.3549rem;
+
+  /* Section générations */
+  --color-generations-wash: #40563f;
+  --color-generations-ground: #c6ccc5;
+  --generations-wash-opacity: 0.16;
+  --generations-map-opacity: 0.2;
+  --generations-peak-opacity: 0.72;
+  --generations-canvas-width: 90rem;
+  --generations-canvas-height: 65.25rem;
+  --radius-generations-photo: 1.125rem;
+  --generations-photo-border: 0.1875rem;
+  --generations-photo-mat: 0.375rem;
+  --generations-photo-bleed: 0.875rem;
+  --generations-photo-width: 12.5rem;
+  --generations-photo-height: 16.6667rem;
+  --generations-photo-group-width: 16.5rem;
+  --generations-photo-group-height: 12.375rem;
+  --generations-photo-tilt-elders: -6deg;
+  --generations-photo-tilt-selfie: 5deg;
+  --generations-photo-tilt-group: -4deg;
+  --shadow-generations-photo: 0 0.85rem 1.75rem rgba(76, 52, 26, 0.16), 0 0.2rem 0.45rem rgba(76, 52, 26, 0.1);
+
+  /* Section audience */
+  --color-audience-card: #fad8c2;
+  --audience-canvas-width: 90rem;
+  --audience-photo-height: 64rem;
+  --audience-canvas-height: 69rem;
+  --audience-photo-opacity: 0.86;
+  --radius-audience-card: 2.2234rem;
+  --audience-card-border: 0.2726rem;
+  --shadow-audience-card: 0 0.2181rem 0.2181rem rgba(0, 0, 0, 0.25);
+  --audience-script-tracking: -0.0444rem;
+
+  /* Section invitation */
+  --embark-canvas-width: 90rem;
+  --embark-canvas-height: 36rem;
+  --embark-photo-width: 17.5rem;
+  --embark-photo-height: 23.333rem;
+  --embark-photo-tilt: -6deg;
+  --embark-copy-left: 34rem;
+  --embark-copy-width: 48rem;
+
+  /* Section suivi */
+  --follow-canvas-width: 90rem;
+  --follow-canvas-height: 40rem;
+  --follow-icon-size: 7.25rem;
+  --color-follow-shade: rgba(76, 52, 26, 0.72);
+  --shadow-follow-icon: 0 0.4rem 0.7rem rgba(26, 24, 22, 0.35);
+  --shadow-kit-text: 0 0.08rem 0.35rem rgba(26, 24, 22, 0.28);
+  --shadow-dream-text: 0 0.08rem 0.45rem rgba(76, 52, 26, 0.35);
+}
+
+/* Les rôles descendent ensemble, un cran de l'échelle à la fois */
+
+@media (max-width: 1024px) {
+  :root {
+    --font-size-lead: var(--font-size-lg);
+    --font-size-label: var(--font-size-md);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --font-size-title: var(--font-size-2xl);
+    --font-size-quote: var(--font-size-xl);
+    --font-size-lead: var(--font-size-lg);
+    --font-size-label: var(--font-size-md);
+    --section-title-offset: var(--space-2xl);
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --font-size-title: var(--font-size-2xl);
+    --font-size-quote: var(--font-size-lg);
+    --font-size-lead: var(--font-size-md);
+    --font-size-label: var(--font-size-base);
+  }
+}

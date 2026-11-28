@@ -1,0 +1,66 @@
+/* ============================================
+   LAYOUT — en-tête du hero
+   ============================================ */
+
+/* --- Navigation superposée à la photo --- */
+
+.hero-header {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.hero-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--hero-mark-size);
+  margin-top: var(--hero-nav-offset);
+  padding-right: var(--hero-nav-padding-end);
+  padding-left: var(--hero-nav-padding-start);
+}
+
+.hero-nav-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.hero-nav-link {
+  width: fit-content;
+  font-family: var(--font-heading);
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-extrabold);
+  line-height: 1;
+  color: var(--color-text);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* --- Bande de crédit --- */
+
+.site-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-secondary);
+}
+
+.site-credit-text {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.4;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.site-credit-link {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
