@@ -1143,16 +1143,6 @@
     height: 100%;
   }
 
-  .snapshot--vide .snapshot-photo {
-    position: absolute;
-    top: -51.42%;
-    left: -16.58%;
-    width: 133.5%;
-    max-width: none;
-    height: 178%;
-    object-fit: fill;
-  }
-
   .snapshot-caption {
     position: absolute;
     right: 0;
